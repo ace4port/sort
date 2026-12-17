@@ -16,7 +16,7 @@ const Sort = () => {
         <li>Abdullah Waqar</li>
         <li>Sandesh Chudal</li>
         <li>Sarthak Parajuli</li>
-        <li>Shrijan Chaudhary</li>
+        <li>Srijan Chaudhary</li>
       </ul>
       <h5>Cards 1 to 5</h5>
       {/* </Grid> */}
